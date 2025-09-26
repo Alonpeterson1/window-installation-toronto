@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GTA Direct Windows & Doors - Premium window and door installation services in Toronto and the Greater Toronto Area">
+    <title>GTA Direct Windows & Doors | Toronto Window & Door Installation</title>
+    <style>
+        :root {
+            --primary: #b70d09;  /* Red */
+            --secondary: #000000; /* Dark gray */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #3a3a3a;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--secondary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--primary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--primary);
+        }
+        .hero {
+            background: linear-gradient(rgba(58,58,58,0.8), rgba(58,58,58,0.8)), url('https://images.unsplash.com/photo-1600585152220-90363fe7e115?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #9a0b07;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(183,13,9,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--secondary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--primary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">GTA <span>Direct</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Premium Windows & Doors in Toronto</h2>
+            <p>Manufacturing, distributing and installing high-performance windows and doors across the GTA</p>
+            <a href="tel:6479664898" class="btn">Get a Free Estimate</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Complete Guide to Window Installation in Toronto</h1>
+
+    <p>Proper <a href="https://gtadirectwindowsdoors.ca/windows/" title="window installation toronto">window installation Toronto</a> is essential for maintaining energy efficiency, security, and aesthetic appeal in any property. GTA Direct Windows & Doors offers professional installation services with high-quality windows that enhance comfort and add value to homes and commercial buildings. Understanding the benefits, process, and considerations involved in window installation helps property owners make informed decisions and enjoy long-lasting results.</p>
+        <img src="https://gtadirectwindowsdoors.ca/wp-content/uploads/2018/09/custom-garage-sliding-patio-front-entry-entrance-doors-toronto-mississauga-hamilton-brampton-markham-vaughan.png" alt="Modern windows and doors" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+             </div>
+<h2>Importance of Professional Window Installation</h2>
+    <p>Windows play a critical role in the functionality and appearance of any property. Professional installation ensures proper sealing, alignment, and performance. Poorly installed windows can lead to air leaks, water infiltration, decreased energy efficiency, and even structural issues over time. Expert installers, like those at GTA Direct Windows & Doors, guarantee precise fitting, preventing common problems associated with DIY or inexperienced installation.</p>
+
+    <h3>Energy Efficiency</h3>
+    <p>Correct installation ensures optimal energy efficiency. Modern windows are designed to prevent heat loss in the winter and reduce heat gain in the summer. Proper sealing and insulation around the frame prevent drafts, helping homeowners save on heating and cooling costs while maintaining comfortable indoor temperatures year-round.</p>
+
+    <h3>Security and Durability</h3>
+    <p>Well-installed windows enhance the security of a property. They prevent easy entry by intruders and provide robust protection against environmental elements. Using quality materials and precise installation techniques ensures durability and longevity, reducing maintenance and replacement costs.</p>
+
+    <h3>Aesthetic Appeal</h3>
+    <p>Windows contribute significantly to the overall look of a home or business. Professional installation ensures that the design complements the architecture, creates clean lines, and provides a polished finish. Well-fitted windows also allow for maximum natural light and unobstructed views, enhancing interior spaces.</p>
+
+    <h2>Types of Windows for Installation</h2>
+    <p>Toronto residents have access to various window types to suit different needs, styles, and budgets. Understanding the available options helps in selecting the best solution for each property.</p>
+
+    <h3>Casement Windows</h3>
+    <p>Casement windows are hinged at the side and open outward, providing excellent ventilation and unobstructed views. They offer a tight seal when closed, enhancing energy efficiency and weather resistance.</p>
+
+    <h3>Sliding Windows</h3>
+    <p>Sliding windows move horizontally along a track, making them ideal for spaces with limited clearance. They are easy to operate, low-maintenance, and provide wide views and controlled ventilation.</p>
+
+    <h3>Double-Hung Windows</h3>
+    <p>Double-hung windows have two operable sashes that slide vertically. This design allows for flexible ventilation and easy cleaning, making them suitable for various residential and commercial settings.</p>
+
+    <h3>Bay and Bow Windows</h3>
+    <p>Bay and bow windows extend outward from the wall, creating additional interior space and offering panoramic views. These windows allow for more natural light, improve aesthetics, and add a sense of spaciousness to rooms.</p>
+
+    <h2>Factors to Consider During Window Installation</h2>
+    <p>Several critical factors impact the success of window installation. Considering these factors ensures performance, longevity, and satisfaction with the final result.</p>
+
+    <h3>Material Choice</h3>
+    <p>Windows are available in materials such as wood, vinyl, aluminum, and fiberglass. Wood provides a classic aesthetic, vinyl offers low maintenance, aluminum is durable and lightweight, and fiberglass combines strength with energy efficiency. The choice of material affects appearance, maintenance, and thermal performance.</p>
+
+    <h3>Proper Measurements</h3>
+    <p>Accurate measurements are crucial for a seamless installation. Improper sizing can lead to drafts, water leakage, and poor operation. Professional installers take precise measurements to ensure a perfect fit and optimal functionality.</p>
+
+    <h3>Energy Ratings</h3>
+    <p>Energy-efficient windows feature low U-values, low-E coatings, and insulated frames to reduce heat transfer. Selecting windows with proper energy ratings is essential for Toronto’s climate to ensure comfort and cost savings.</p>
+
+    <h3>Professional Expertise</h3>
+    <p>Experienced installers ensure proper alignment, secure sealing, and compliance with local building codes. Professional expertise guarantees long-lasting results, improved performance, and protection against common installation issues.</p>
+
+    <h2>Step-by-Step Window Installation Process</h2>
+    <p>Professional window installation follows a detailed process to achieve optimal results. Toronto residents can expect precise execution when hiring experienced services like GTA Direct Windows & Doors.</p>
+
+    <h3>Removal of Old Windows</h3>
+    <p>The first step involves safely removing old windows and preparing the opening. This includes cleaning the frame, inspecting for damage, and making necessary repairs to ensure a smooth installation.</p>
+
+    <h3>Preparation and Alignment</h3>
+    <p>The opening is carefully measured, and the new window is aligned perfectly to ensure proper fit. Leveling, shimming, and insulation materials are applied to achieve a tight seal and smooth operation.</p>
+
+    <h3>Installation and Sealing</h3>
+    <p>The window is secured in place using screws or anchors, and gaps are sealed with caulking or foam insulation. Proper sealing prevents air and water infiltration, enhances energy efficiency, and extends the life of the window.</p>
+
+    <h3>Finishing Touches</h3>
+    <p>Trim, flashing, and interior finishes are installed to complete the project. Final adjustments ensure smooth operation, and installers test the window for proper functionality and security.</p>
+
+    <h2>Benefits of Choosing GTA Direct Windows & Doors</h2>
+    <p>Toronto homeowners and businesses trust GTA Direct Windows & Doors for high-quality products and professional services. The company provides a wide selection of windows, expert guidance, and precise installation, ensuring satisfaction with every project.</p>
+
+    <h3>High-Quality Products</h3>
+    <p>GTA Direct offers durable, energy-efficient windows with various styles, materials, and finishes. Clients can choose solutions that meet both aesthetic and functional requirements.</p>
+
+    <h3>Professional Installation</h3>
+    <p>Experienced installers guarantee accurate fitting, proper sealing, and compliance with building codes. This ensures energy efficiency, longevity, and optimal performance.</p>
+
+    <h3>Customer Support</h3>
+    <p>GTA Direct provides ongoing support, addressing questions, maintenance tips, and warranty services. Reliable customer service ensures long-term satisfaction and peace of mind.</p>
+
+    <h2>Conclusion</h2>
+    <p>Professional <strong>window installation Toronto</strong> enhances energy efficiency, security, and the aesthetic appeal of any property. Working with trusted providers like GTA Direct Windows & Doors ensures access to high-quality products, expert installation, and personalized service. From precise measurements and advanced materials to proper sealing and finishing, professional window installation delivers lasting performance and improved comfort for homes and commercial properties alike.</p>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-window-maximize"></i>
+                <h3>Window Installation</h3>
+                <p>Professional installation of energy-efficient windows for homes and businesses.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-door-open"></i>
+                <h3>Door Installation</h3>
+                <p>Expert installation of entry doors, patio doors, and more.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-home"></i>
+                <h3>Residential Services</h3>
+                <p>Complete window and door solutions for your home.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-building"></i>
+                <h3>Commercial Services</h3>
+                <p>High-performance windows and doors for commercial properties.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-tools"></i>
+                <h3>Custom Solutions</h3>
+                <p>Tailored window and door designs to meet your specific needs.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-clipboard-check"></i>
+                <h3>Free Estimates</h3>
+                <p>No-obligation quotes for all your window and door projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">We service Toronto, Mississauga, Brampton, Hamilton, Markham, Vaughan and more. Call us today to schedule a free estimate!</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> (647) 966-4898</p>
+                <p><strong>Email:</strong> info@gtadirect.ca</p>
+                <p><strong>Address:</strong> 1110 Finch Avenue West, Toronto, ON, Canada, M3J 3J4</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:6479664898" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5762.407230345279!2d-79.474343!3d43.768632!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b2ff6f41b7677%3A0x92069ebb4f4b50ff!2sGTA%20Direct%20Windows%20%26%20Doors!5e0!3m2!1sen!2sus!4v1735371587298!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>GTA Direct Windows & Doors manufactures, distributes and installs high-performance windows and doors in the Greater Toronto Area.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Service Areas</h3>
+                    <p>Toronto</p>
+                    <p>Mississauga</p>
+                    <p>Brampton</p>
+                    <p>Hamilton</p>
+                    <p>Markham</p>
+                    <p>Vaughan</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>(647) 966-4898</p>
+                    <p>info@gtadirect.ca</p>
+                    <p>1110 Finch Ave West</p>
+                    <p>Toronto, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 GTA Direct Windows & Doors. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
